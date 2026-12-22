@@ -1242,17 +1242,17 @@ void StartMainTask(void *argument)
     lock_All.pos_current=HAL_GPIO_ReadPin(DI_87_S15_m_GPIO_Port,DI_87_S15_m_Pin);
     if ((lock_All.pos_previous==GPIO_PIN_SET) && (lock_All.pos_current==GPIO_PIN_RESET))
     {
-      if ((feed_motion!=1)||(feed_motion!=2))
+      if ((feed_motion!=1)&&(feed_motion!=2))
       {
         HAL_GPIO_WritePin(DO_308_Clamp_x_GPIO_Port,DO_308_Clamp_x_Pin,GPIO_PIN_RESET);
         HAL_GPIO_WritePin(led_X_lock_m_GPIO_Port,led_X_lock_m_Pin,GPIO_PIN_RESET);
       }
-      if ((feed_motion!=3)||(feed_motion!=4))
+      if ((feed_motion!=3)&&(feed_motion!=4))
       {
         HAL_GPIO_WritePin(DO_310_Clamp_y_GPIO_Port,DO_310_Clamp_y_Pin,GPIO_PIN_RESET);
         HAL_GPIO_WritePin(led_Y_lock_m_GPIO_Port,led_Y_lock_m_Pin,GPIO_PIN_RESET);
       }
-      if ((feed_motion!=5)||(feed_motion!=6))
+      if ((feed_motion!=5)&&(feed_motion!=6))
       {
         HAL_GPIO_WritePin(DO_312_Clamp_z_GPIO_Port,DO_312_Clamp_z_Pin,GPIO_PIN_RESET);
         HAL_GPIO_WritePin(led_Z_lock_m_GPIO_Port,led_Z_lock_m_Pin,GPIO_PIN_RESET);  //reset mens on
