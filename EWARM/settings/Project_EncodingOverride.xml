@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <userOverrides>
     <override>
+        <path>C:\Users\user\Documents\Milling-Machine\Core\Inc\main.h</path>
+        <encoding>UTF-8</encoding>
+    </override>
+    <override>
         <path>C:\Users\user\Documents\Milling-Machine\Core\Src\freertos.c</path>
         <encoding>UTF-8</encoding>
     </override>

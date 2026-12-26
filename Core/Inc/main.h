@@ -113,11 +113,11 @@ void Error_Handler(void);
 #define DI_275_S29_m_GPIO_Port GPIOA
 #define SPI_CS_Pin GPIO_PIN_4
 #define SPI_CS_GPIO_Port GPIOC
-#define INT_Pin GPIO_PIN_5
+#define INT_Pin GPIO_PIN_5                           
 #define INT_GPIO_Port GPIOC
 #define DI_34_S7_m_Pin GPIO_PIN_11
 #define DI_34_S7_m_GPIO_Port GPIOF
-#define S6_m1_on_m_Pin GPIO_PIN_12
+#define S6_m1_on_m_Pin GPIO_PIN_12              //TODO не использован, посмотреть че да где
 #define S6_m1_on_m_GPIO_Port GPIOF
 #define ReserveDI2_m_Pin GPIO_PIN_13
 #define ReserveDI2_m_GPIO_Port GPIOF
@@ -171,7 +171,7 @@ void Error_Handler(void);
 #define Feed_TR_H3_m_GPIO_Port GPIOC
 #define Feed_TR_L3_m_Pin GPIO_PIN_7
 #define Feed_TR_L3_m_GPIO_Port GPIOC
-#define RST_Pin GPIO_PIN_8
+#define RST_Pin GPIO_PIN_8                             
 #define RST_GPIO_Port GPIOC
 #define DO_308_Clamp_x_Pin GPIO_PIN_9
 #define DO_308_Clamp_x_GPIO_Port GPIOC
