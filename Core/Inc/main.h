@@ -91,10 +91,6 @@ void Error_Handler(void);
 #define Q7_GPIO_Port GPIOC
 #define Q8_Pin GPIO_PIN_1
 #define Q8_GPIO_Port GPIOC
-#define SPI_MISO_Pin GPIO_PIN_2
-#define SPI_MISO_GPIO_Port GPIOC
-#define SPI_MOSI_Pin GPIO_PIN_3
-#define SPI_MOSI_GPIO_Port GPIOC
 #define AI_L14_374_m_Pin GPIO_PIN_0
 #define AI_L14_374_m_GPIO_Port GPIOA
 #define AI_manual_364_m_Pin GPIO_PIN_1
@@ -111,14 +107,10 @@ void Error_Handler(void);
 #define DI_276_S30_m_GPIO_Port GPIOA
 #define DI_275_S29_m_Pin GPIO_PIN_7
 #define DI_275_S29_m_GPIO_Port GPIOA
-#define SPI_CS_Pin GPIO_PIN_4
-#define SPI_CS_GPIO_Port GPIOC
-#define INT_Pin GPIO_PIN_5                           
-#define INT_GPIO_Port GPIOC
 #define DI_34_S7_m_Pin GPIO_PIN_11
 #define DI_34_S7_m_GPIO_Port GPIOF
-#define S6_m1_on_m_Pin GPIO_PIN_12              //TODO не использован, посмотреть че да где
-#define S6_m1_on_m_GPIO_Port GPIOF
+#define reserve_di3_m_Pin GPIO_PIN_12
+#define reserve_di3_m_GPIO_Port GPIOF
 #define ReserveDI2_m_Pin GPIO_PIN_13
 #define ReserveDI2_m_GPIO_Port GPIOF
 #define DI_26_S4_m_Pin GPIO_PIN_14
@@ -137,8 +129,6 @@ void Error_Handler(void);
 #define tacho_dir_left_GPIO_Port GPIOE
 #define DI_63_S9_m_Pin GPIO_PIN_15
 #define DI_63_S9_m_GPIO_Port GPIOE
-#define SPI_CLK_Pin GPIO_PIN_10
-#define SPI_CLK_GPIO_Port GPIOB
 #define Q2_Pin GPIO_PIN_11
 #define Q2_GPIO_Port GPIOB
 #define Q3_Pin GPIO_PIN_12
@@ -171,8 +161,6 @@ void Error_Handler(void);
 #define Feed_TR_H3_m_GPIO_Port GPIOC
 #define Feed_TR_L3_m_Pin GPIO_PIN_7
 #define Feed_TR_L3_m_GPIO_Port GPIOC
-#define RST_Pin GPIO_PIN_8                             
-#define RST_GPIO_Port GPIOC
 #define DO_308_Clamp_x_Pin GPIO_PIN_9
 #define DO_308_Clamp_x_GPIO_Port GPIOC
 #define DI_260_S22_m_Pin GPIO_PIN_8
